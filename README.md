@@ -1,5 +1,3 @@
-<<<<<<< HEAD
-Projeto introdutório para praticar versionamento com Git.
-=======
-Projeto simples para aprender Git e GitHub Flow.
->>>>>>> daniel/docs/ajusta-readme
+# Meu Projeto Git
+
+Projeto introdutório para praticar versionamento com Git e aprender GitHub Flow.
